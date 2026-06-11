@@ -1,0 +1,14 @@
+Name: Pranitha
+
+Education:
+B.Tech Computer Science
+
+Skills:
+Java Spring Boot MySQL HTML
+
+Projects:
+ATS Resume Checker
+Portfolio Website
+
+Experience:
+Intern at ABC Company
