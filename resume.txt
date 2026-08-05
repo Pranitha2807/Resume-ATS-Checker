@@ -1,0 +1,13 @@
+Name: Pranitha Taneti
+
+Skills:
+Java
+Spring Boot
+MySQL
+HTML
+
+Education:
+B.Tech Information Technology
+
+Experience:
+Projects
